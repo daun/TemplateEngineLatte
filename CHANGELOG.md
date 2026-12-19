@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.3.0]
+
+* Allow `composer/installers` v2.
+
 ## [2.2.0] - 2025-08-02
 
 * Allow access to Latte instance from outside of the module
